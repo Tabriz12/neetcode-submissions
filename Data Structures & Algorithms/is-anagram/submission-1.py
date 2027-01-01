@@ -1,0 +1,8 @@
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
+
+
+        from collections import Counter as cr
+
+        return cr(s) == cr(t)
+        
